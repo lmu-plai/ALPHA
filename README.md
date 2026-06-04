@@ -1,6 +1,6 @@
 # ALPHA
 
-The official implementation of paper "ALPHA: Active Learning with PAC-Bayesian Theory for Android Malware Detection" [pdf](https://www.plai.ifi.lmu.de/publications/asiaccs26-alpha.pdf)
+The official implementation of paper "ALPHA: Active Learning with PAC-Bayesian Theory for Android Malware Detection" [(pdf)](https://www.plai.ifi.lmu.de/publications/asiaccs26-alpha.pdf)
 
 Authors: Yaomengxi Han*, Yunru Wang*, Debarghya Ghoshdastidar, Johannes Kinder
 
