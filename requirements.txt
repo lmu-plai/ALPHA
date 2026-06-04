@@ -1,0 +1,12 @@
+adapt==0.4.4
+joblib
+numpy==1.26.4
+psutil
+python-dateutil
+scikit-learn==1.4.2
+scipy==1.11.0
+termcolor
+torch==2.3.0
+pytorch-metric-learning==2.9.0
+tqdm
+xgboost
