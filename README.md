@@ -1,6 +1,6 @@
 # ALPHA
 
-The official implementation of paper "ALPHA: Active Learning with PAC-Bayesian Theory for Android Malware Detection" [(pdf)](https://www.plai.ifi.lmu.de/publications/asiaccs26-alpha.pdf)
+The official implementation of paper "ALPHA: Active Learning with PAC-Bayesian Theory for Android Malware Detection" ([pdf](https://www.plai.ifi.lmu.de/publications/asiaccs26-alpha.pdf))
 
 Authors: Yaomengxi Han*, Yunru Wang*, Debarghya Ghoshdastidar, Johannes Kinder
 
@@ -180,6 +180,6 @@ These directories are generated artifacts and are ignored by git.
 The ALPHA core components (three stages) live in `alpha/`; dataset loading, model setup,
 monthly runs, and validation tuning live in `experiments/`.
 
-The files in `hcc_wrappers/` are compatibility code for ALPHA using HCC pipelines. They are not a replacement for the upstream HCC code.
+The files in `hcc_wrappers` are compatibility code for ALPHA using HCC pipelines. They are not a replacement for the upstream HCC code.
 
 Parts of this artifact were refactored with assistance from AI coding tools and reviewed by the authors.
